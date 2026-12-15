@@ -1,0 +1,7 @@
+.contact { border-top: 1px solid var(--line); }
+.contact-text { color: var(--muted); margin: 1.25rem 0 2rem; max-width: 50ch; }
+.contact-mail { display: inline-block; font-family: var(--head); font-weight: 700; font-size: clamp(1.4rem, 4.5vw, 2.8rem); letter-spacing: -0.02em; border-bottom: 3px solid var(--gold); word-break: break-all; }
+.contact-mail:hover { color: var(--gold); }
+.contact-row { display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 1.5rem 0 2rem; color: var(--muted); }
+.contact-row a:hover { color: var(--mist); }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 1rem; }

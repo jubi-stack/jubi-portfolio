@@ -1,0 +1,8 @@
+.about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3rem; margin-top: 2.5rem; align-items: start; }
+.about-text p { color: var(--muted); max-width: 58ch; margin-bottom: 1.1rem; font-size: 1.05rem; }
+.about-card { border: 1px solid var(--line); border-radius: 18px; background: var(--deep); padding: .5rem 1.5rem; }
+.about-card div { padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
+.about-card div:last-child { border-bottom: 0; }
+.about-card dt { font-size: .85rem; color: var(--muted); }
+.about-card dd { font-family: var(--head); font-size: 1.05rem; font-weight: 700; line-height: 1.35; }
+@media (max-width: 800px) { .about-grid { grid-template-columns: 1fr; gap: 2rem; } }

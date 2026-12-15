@@ -1,0 +1,34 @@
+.hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3.5rem; align-items: center; min-height: calc(100vh - 4rem); padding-top: 3rem; }
+.hero-hello { color: var(--gold); font-weight: 600; margin-bottom: .5rem; }
+.hero h1 { font-family: var(--head); font-weight: 800; font-size: clamp(2.8rem, 7vw, 5.2rem); line-height: 1; letter-spacing: -0.035em; }
+.hero-role { font-family: var(--head); font-size: 1.4rem; color: var(--muted); margin: 1rem 0 1.25rem; }
+.hero-intro { max-width: 46ch; color: var(--muted); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+
+.pass { display: grid; grid-template-columns: 1fr 150px; background: var(--mist); color: var(--ink); border-radius: 22px; box-shadow: 0 30px 60px rgba(0,0,0,.35); transform: rotate(2deg); animation: land 1s cubic-bezier(.2,.8,.2,1) both; position: relative; }
+.pass::before, .pass::after { content: ""; position: absolute; right: 150px; width: 28px; height: 28px; background: var(--ink); border-radius: 50%; transform: translateX(50%); }
+.pass::before { top: -14px; } .pass::after { bottom: -14px; }
+.pass-main { padding: 1.75rem; }
+.pass-route { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.pass-route strong { display: block; font-family: var(--head); font-size: 2.6rem; line-height: 1; }
+.pass-route small { font-size: .78rem; color: #4a6b66; }
+.pass-path { flex: 1; border-top: 2px dashed var(--moss); position: relative; height: 0; }
+.plane { position: absolute; top: -.85rem; left: 0; color: var(--moss); font-size: 1.3rem; animation: fly 3s .8s ease-in-out both; }
+.pass-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem 1.25rem; margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid rgba(10,38,37,.15); }
+.pass-fields dt { font-family: var(--mono); font-size: .7rem; color: #4a6b66; }
+.pass-fields dd { font-weight: 600; line-height: 1.3; }
+.pass-fields .ok { color: #137a4b; }
+.pass-stub { border-left: 2px dashed rgba(10,38,37,.3); padding: 1.25rem; display: flex; align-items: center; }
+.pass-stub img { width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: top; border-radius: 12px; }
+@keyframes land { from { opacity: 0; transform: translateY(40px) rotate(-6deg); } }
+@keyframes fly { from { left: 0; } to { left: calc(100% - 1.3rem); } }
+@media (max-width: 880px) {
+  .hero { grid-template-columns: 1fr; gap: 2.5rem; min-height: 0; }
+  .pass { transform: none; }
+}
+@media (max-width: 460px) {
+  .pass { grid-template-columns: 1fr; }
+  .pass::before, .pass::after { display: none; }
+  .pass-stub { border-left: 0; border-top: 2px dashed rgba(10,38,37,.3); }
+  .pass-stub img { max-width: 160px; margin: 0 auto; }
+}

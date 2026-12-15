@@ -1,0 +1,8 @@
+.skill-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; margin-top: 2.5rem; }
+.skill-group { background: var(--deep); border-radius: 18px; padding: 1.5rem; border-top: 3px solid var(--gold); }
+.skill-group:nth-child(2) { border-color: #7fd1b9; }
+.skill-group:nth-child(3) { border-color: #f0907a; }
+.skill-group:nth-child(4) { border-color: var(--mist); }
+.skill-group h3 { font-family: var(--head); font-size: 1.3rem; margin-bottom: 1rem; }
+.skill-group ul { display: flex; flex-wrap: wrap; gap: .5rem; }
+.skill-group li { padding: .3rem .8rem; border: 1px solid var(--line); border-radius: 999px; font-size: .9rem; }

@@ -1,0 +1,13 @@
+.timeline { margin-top: 2.5rem; border-left: 2px solid var(--moss); padding-left: 2rem; display: flex; flex-direction: column; gap: 3rem; }
+.timeline > li { position: relative; }
+.timeline > li::before { content: ""; position: absolute; left: calc(-2rem - 7px); top: .45rem; width: 12px; height: 12px; border-radius: 50%; background: var(--gold); }
+.when { font-family: var(--mono); font-size: .8rem; color: var(--gold); }
+.experience h3 { font-family: var(--head); font-size: 1.35rem; margin: .25rem 0; }
+.org { color: var(--muted); margin-bottom: .75rem; }
+.timeline ul { display: flex; flex-direction: column; gap: .6rem; max-width: 68ch; }
+.timeline ul li { color: var(--muted); padding-left: 1.1rem; position: relative; }
+.timeline ul li::before { content: ""; position: absolute; left: 0; top: .7em; width: 6px; height: 2px; background: var(--gold); }
+.edu { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 4rem; padding: 2rem; background: var(--deep); border-radius: 18px; }
+.cert { display: flex; flex-direction: column; margin-top: .75rem; }
+.cert span { color: var(--muted); font-size: .9rem; }
+@media (max-width: 700px) { .edu { grid-template-columns: 1fr; } .timeline { padding-left: 1.25rem; } .timeline > li::before { left: calc(-1.25rem - 7px); } }
