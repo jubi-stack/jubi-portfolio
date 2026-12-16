@@ -5,30 +5,20 @@
 .hero-intro { max-width: 46ch; color: var(--muted); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
 
-.pass { display: grid; grid-template-columns: 1fr 150px; background: var(--mist); color: var(--ink); border-radius: 22px; box-shadow: 0 30px 60px rgba(0,0,0,.35); transform: rotate(2deg); animation: land 1s cubic-bezier(.2,.8,.2,1) both; position: relative; }
-.pass::before, .pass::after { content: ""; position: absolute; right: 150px; width: 28px; height: 28px; background: var(--ink); border-radius: 50%; transform: translateX(50%); }
-.pass::before { top: -14px; } .pass::after { bottom: -14px; }
-.pass-main { padding: 1.75rem; }
-.pass-route { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-.pass-route strong { display: block; font-family: var(--head); font-size: 2.6rem; line-height: 1; }
-.pass-route small { font-size: .78rem; color: #4a6b66; }
-.pass-path { flex: 1; border-top: 2px dashed var(--moss); position: relative; height: 0; }
-.plane { position: absolute; top: -.85rem; left: 0; color: var(--moss); font-size: 1.3rem; animation: fly 3s .8s ease-in-out both; }
-.pass-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem 1.25rem; margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid rgba(10,38,37,.15); }
-.pass-fields dt { font-family: var(--mono); font-size: .7rem; color: #4a6b66; }
-.pass-fields dd { font-weight: 600; line-height: 1.3; }
-.pass-fields .ok { color: #137a4b; }
-.pass-stub { border-left: 2px dashed rgba(10,38,37,.3); padding: 1.25rem; display: flex; align-items: center; }
-.pass-stub img { width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: top; border-radius: 12px; }
-@keyframes land { from { opacity: 0; transform: translateY(40px) rotate(-6deg); } }
-@keyframes fly { from { left: 0; } to { left: calc(100% - 1.3rem); } }
+.hero-visual { position: relative; width: min(100%, 380px); justify-self: center; padding: 0 18px 18px 0; }
+.hero-ring { position: absolute; inset: 18px 0 0 18px; border: 2px solid var(--gold); border-radius: 999px 999px 28px 28px; }
+.hero-photo { position: relative; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; background: var(--deep); border-radius: 999px 999px 24px 24px; animation: rise .9s cubic-bezier(.2, .8, .2, 1) both; }
+
+.chip { position: absolute; display: inline-flex; align-items: center; gap: .5rem; padding: .5rem 1rem; background: var(--mist); color: var(--ink); border-radius: 999px; font-size: .85rem; font-weight: 600; box-shadow: 0 12px 28px rgba(0, 0, 0, .35); animation: float 4s ease-in-out infinite alternate; }
+.chip i { width: 8px; height: 8px; border-radius: 50%; background: #137a4b; }
+.chip-a { top: 14%; left: -1.25rem; }
+.chip-b { top: 50%; right: 0; animation-delay: -1.3s; }
+.chip-c { bottom: 6%; left: -1.25rem; animation-delay: -2.6s; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes float { to { transform: translateY(-8px); } }
+
 @media (max-width: 880px) {
   .hero { grid-template-columns: 1fr; gap: 2.5rem; min-height: 0; }
-  .pass { transform: none; }
-}
-@media (max-width: 460px) {
-  .pass { grid-template-columns: 1fr; }
-  .pass::before, .pass::after { display: none; }
-  .pass-stub { border-left: 0; border-top: 2px dashed rgba(10,38,37,.3); }
-  .pass-stub img { max-width: 160px; margin: 0 auto; }
+  .hero-visual { width: min(100%, 320px); }
 }

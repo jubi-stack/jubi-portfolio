@@ -4,7 +4,7 @@ import "./About.css";
 export default function About() {
   return (
     <section id="about" className="section about">
-      <h2 className="section-title">Landed in Dubai, ready to start.</h2>
+      <h2 className="section-title">About Me</h2>
       <div className="about-grid">
         <div className="about-text">
           {profile.about.map((p) => <p key={p}>{p}</p>)}

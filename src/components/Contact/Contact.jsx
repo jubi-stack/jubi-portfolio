@@ -1,7 +1,13 @@
 import { profile } from "../../data/portfolio";
+import { openAndDownload } from "../../utils/openAndDownload";
 import "./Contact.css";
 
 export default function Contact() {
+  const handleResume = (e) => {
+    e.preventDefault();
+    openAndDownload(profile.resume, "Jubairiyath_Misriya_Resume.pdf");
+  };
+
   return (
     <section id="contact" className="section contact">
       <h2 className="section-title">Hiring in the UAE? Let's talk.</h2>
@@ -13,7 +19,7 @@ export default function Contact() {
       </div>
       <div className="contact-actions">
         <a className="btn btn-solid" href={`mailto:${profile.email}`}>Email me</a>
-        <a className="btn btn-ghost" href={profile.resume} target="_blank" rel="noreferrer">View resume</a>
+        <a className="btn btn-ghost" href={profile.resume} onClick={handleResume}>View resume</a>
       </div>
     </section>
   );

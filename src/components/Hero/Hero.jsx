@@ -16,24 +16,10 @@ export default function Hero() {
         </div>
       </div>
 
-      <article className="pass" aria-label="Boarding pass">
-        <div className="pass-main">
-          <div className="pass-route">
-            <div><strong>{profile.from.code}</strong><small>{profile.from.city}</small></div>
-            <div className="pass-path" aria-hidden="true"><span className="plane">✈</span></div>
-            <div><strong>{profile.to.code}</strong><small>{profile.to.city}</small></div>
-          </div>
-          <dl className="pass-fields">
-            <div><dt>Passenger</dt><dd>{profile.name}</dd></div>
-            <div><dt>Role</dt><dd>{profile.role}</dd></div>
-            <div><dt>Now in</dt><dd>{profile.based}</dd></div>
-            <div><dt>Status</dt><dd className="ok">{profile.status}</dd></div>
-          </dl>
-        </div>
-        <div className="pass-stub">
-          <img src={photo} alt={profile.name} />
-        </div>
-      </article>
+      <div className="hero-visual">
+        <div className="hero-ring" aria-hidden="true" />
+        <img className="hero-photo" src={photo} alt={profile.name} />
+      </div>
     </section>
   );
 }

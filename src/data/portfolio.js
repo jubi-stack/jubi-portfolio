@@ -22,7 +22,6 @@ export const profile = {
   facts: [
     ["Based in", "Al Qusais, Dubai, UAE"],
     ["Availability", "Immediately available"],
-    ["Visa", "Indian passport holder, ready to apply for a UAE employment visa on offer"],
     ["Looking for", "Developer, QA or technical support role"],
   ],
   languages: "English (professional), Malayalam (native), Hindi (conversational)",
